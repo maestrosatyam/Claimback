@@ -1,0 +1,1 @@
+airports.json is derived from OurAirports (https://ourairports.com/data/), released into the public domain. Filter: IATA code present, scheduled_service=yes, type large/medium/small airport. Columns: [iata, lat, lon, iso_country, name]. Retrieved 2026-11-26.

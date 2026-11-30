@@ -1,0 +1,56 @@
+{
+ "mode": "only_in_cloud",
+ "evidence_mode": "SDK_CLOUD_LIVE",
+ "started": "2026-11-26T18:00:00.263Z",
+ "ended": "2026-11-26T18:01:53.278Z",
+ "sdk": {
+  "firebase": "13.4.0"
+ },
+ "cloud_model": "gemini-3.5-flash-lite",
+ "docs": 77,
+ "call_failures": 0,
+ "echo_stub_responses": 0,
+ "overall": {
+  "fields": 336,
+  "correct": 286,
+  "wrong": 2,
+  "hallucinated": 0,
+  "missing": 31,
+  "correctly_empty": 17,
+  "recall_of_present_fields": 0.897,
+  "precision_of_returned_values": 0.993,
+  "wrong_or_hallucinated_but_marked_verified_in_text": 2
+ },
+ "non_trap": {
+  "fields": 328,
+  "correct": 283,
+  "wrong": 2,
+  "hallucinated": 0,
+  "missing": 31,
+  "correctly_empty": 12,
+  "recall_of_present_fields": 0.896,
+  "precision_of_returned_values": 0.993,
+  "wrong_or_hallucinated_but_marked_verified_in_text": 2
+ },
+ "median_ms": 1418,
+ "wrong_fields": [
+  {
+   "doc": "una_02",
+   "field": "merchant",
+   "got": "GROCERY MART",
+   "gold": "Brightpath Home",
+   "status": "verified_in_text",
+   "outcome": "wrong"
+  },
+  {
+   "doc": "una_02",
+   "field": "amount",
+   "got": "23.40",
+   "gold": "89",
+   "status": "verified_in_text",
+   "outcome": "wrong"
+  }
+ ],
+ "missing_fields": 31,
+ "corpus": "evaluation/claimback_corpus.json (77 synthetic documents, 10 claim kinds, seed 26112026)"
+}

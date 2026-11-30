@@ -1,0 +1,39 @@
+{
+ "method": "regex_baseline_v1",
+ "evidence_mode": "SYNTHETIC_FIXTURE",
+ "ai_used": false,
+ "docs": 77,
+ "overall": {
+  "fields": 336,
+  "correct": 222,
+  "wrong": 13,
+  "hallucinated": 0,
+  "missing": 84,
+  "correctly_empty": 17,
+  "recall_of_present_fields": 0.696,
+  "precision_of_returned_values": 0.945,
+  "wrong_or_hallucinated_but_marked_verified_in_text": 13
+ },
+ "traps_only": {
+  "fields": 8,
+  "correct": 3,
+  "wrong": 0,
+  "hallucinated": 0,
+  "missing": 0,
+  "correctly_empty": 5,
+  "recall_of_present_fields": 1,
+  "precision_of_returned_values": 1,
+  "wrong_or_hallucinated_but_marked_verified_in_text": 0
+ },
+ "non_trap": {
+  "fields": 328,
+  "correct": 219,
+  "wrong": 13,
+  "hallucinated": 0,
+  "missing": 84,
+  "correctly_empty": 12,
+  "recall_of_present_fields": 0.693,
+  "precision_of_returned_values": 0.944,
+  "wrong_or_hallucinated_but_marked_verified_in_text": 13
+ }
+}

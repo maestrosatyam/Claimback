@@ -1,0 +1,87 @@
+{
+ "method": "keyword_scoring_v1",
+ "evidence_mode": "SYNTHETIC_FIXTURE",
+ "ai_used": false,
+ "docs": 74,
+ "top1_correct": 67,
+ "accuracy": 0.905,
+ "by_kind": {
+  "order_not_delivered": {
+   "n": 11,
+   "ok": 8
+  },
+  "faulty_goods": {
+   "n": 11,
+   "ok": 9
+  },
+  "withdrawal_14_day": {
+   "n": 10,
+   "ok": 8
+  },
+  "unauthorised_charge": {
+   "n": 10,
+   "ok": 10
+  },
+  "flight_disruption": {
+   "n": 14,
+   "ok": 14
+  },
+  "rail_delay": {
+   "n": 4,
+   "ok": 4
+  },
+  "baggage_problem": {
+   "n": 4,
+   "ok": 4
+  },
+  "package_holiday": {
+   "n": 4,
+   "ok": 4
+  },
+  "subscription_charge": {
+   "n": 4,
+   "ok": 4
+  },
+  "general_complaint": {
+   "n": 2,
+   "ok": 2
+  }
+ },
+ "wrong": [
+  {
+   "id": "hard_01",
+   "gold": "order_not_delivered",
+   "got": "unauthorised_charge"
+  },
+  {
+   "id": "hard_02",
+   "gold": "order_not_delivered",
+   "got": null
+  },
+  {
+   "id": "hard_03",
+   "gold": "order_not_delivered",
+   "got": null
+  },
+  {
+   "id": "hard_05",
+   "gold": "faulty_goods",
+   "got": "order_not_delivered"
+  },
+  {
+   "id": "hard_06",
+   "gold": "faulty_goods",
+   "got": null
+  },
+  {
+   "id": "hard_07",
+   "gold": "withdrawal_14_day",
+   "got": null
+  },
+  {
+   "id": "hard_08",
+   "gold": "withdrawal_14_day",
+   "got": null
+  }
+ ]
+}

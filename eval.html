@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Claimback evaluation runner (synthetic corpus only)</title></head>
+<body style="font:16px system-ui;max-width:900px;margin:20px auto;padding:0 12px">
+<h1>Claimback evaluation runner</h1>
+<p>Runs the 56-document <strong>synthetic</strong> corpus through Firebase AI Logic extraction and scores it against gold labels. Nothing personal. Each run makes up to 56 model calls.</p>
+<p><button id="run-cloud">Run cloud-only (ONLY_IN_CLOUD)</button> <button id="run-local">Run local-only (ONLY_ON_DEVICE; needs a capable Chrome)</button> <span id="prog"></span></p>
+<pre id="out" style="white-space:pre-wrap;background:#f4f4f4;padding:10px;max-height:60vh;overflow:auto"></pre>
+<script type="module" src="/src/eval.ts"></script></body></html>
